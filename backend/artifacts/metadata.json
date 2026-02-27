@@ -1,0 +1,139 @@
+{
+  "best_model": "XGBoost",
+  "ensemble_models": [],
+  "feature_columns": [
+    "hour",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "departures_count",
+    "international_departures",
+    "business_class_seats",
+    "avg_load_factor",
+    "is_holiday",
+    "festival_event",
+    "weather_score",
+    "rain_flag",
+    "peak_multiplier",
+    "lag_1",
+    "lag_2",
+    "lag_24",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos",
+    "peak_x_flights",
+    "peak_x_intl",
+    "weather_x_peak",
+    "lag_avg",
+    "is_peak_hour",
+    "lag_3",
+    "lag_6",
+    "lag_12",
+    "rolling_mean_3",
+    "rolling_std_3",
+    "rolling_mean_6",
+    "rolling_mean_24",
+    "range_6",
+    "diff_1",
+    "diff_24",
+    "diff_2",
+    "hour_crowd_mean",
+    "weekend_x_hour",
+    "holiday_x_hour"
+  ],
+  "target": "lounge_entries",
+  "train_size": 6968,
+  "test_size": 1743,
+  "results": {
+    "RandomForest": {
+      "MAE": 4.0012,
+      "RMSE": 5.0329,
+      "R2": 0.8846
+    },
+    "XGBoost": {
+      "MAE": 3.9592,
+      "RMSE": 4.9594,
+      "R2": 0.8879
+    },
+    "LightGBM": {
+      "MAE": 4.0456,
+      "RMSE": 5.042,
+      "R2": 0.8841
+    },
+    "Ensemble": {
+      "MAE": 3.9666,
+      "RMSE": 4.9554,
+      "R2": 0.8881
+    }
+  },
+  "detailed_results": {
+    "RandomForest": {
+      "MAE": 4.0012,
+      "RMSE": 5.0329,
+      "R2": 0.8846,
+      "MAPE": 82.25,
+      "max_error": 21.28,
+      "within_5_pct": 67.3,
+      "within_10_pct": 95.9,
+      "train_MAE": 2.9011,
+      "train_R2": 0.9365,
+      "cv_mae": 4.1885,
+      "cv_std": 0.1495
+    },
+    "XGBoost": {
+      "MAE": 3.9592,
+      "RMSE": 4.9594,
+      "R2": 0.8879,
+      "MAPE": 80.63,
+      "max_error": 19.2,
+      "within_5_pct": 69.0,
+      "within_10_pct": 95.9,
+      "train_MAE": 3.0031,
+      "train_R2": 0.9343,
+      "cv_mae": 4.0665,
+      "cv_std": 0.1309
+    },
+    "LightGBM": {
+      "MAE": 4.0456,
+      "RMSE": 5.042,
+      "R2": 0.8841,
+      "MAPE": 80.36,
+      "max_error": 18.88,
+      "within_5_pct": 67.8,
+      "within_10_pct": 95.6,
+      "train_MAE": 2.3534,
+      "train_R2": 0.9589,
+      "cv_mae": 4.1098,
+      "cv_std": 0.112
+    },
+    "Ensemble": {
+      "MAE": 3.9666,
+      "RMSE": 4.9554,
+      "R2": 0.8881,
+      "MAPE": 80.81,
+      "max_error": 18.56,
+      "within_5_pct": 68.6,
+      "within_10_pct": 95.6,
+      "train_MAE": 2.7261,
+      "train_R2": 0.9456,
+      "cv_mae": 3.9666,
+      "cv_std": 0.0
+    }
+  },
+  "best_metrics": {
+    "MAE": 3.9592,
+    "RMSE": 4.9594,
+    "R2": 0.8879,
+    "MAPE": 80.63,
+    "max_error": 19.2,
+    "within_5_pct": 69.0,
+    "within_10_pct": 95.9,
+    "train_MAE": 3.0031,
+    "train_R2": 0.9343,
+    "cv_mae": 4.0665,
+    "cv_std": 0.1309
+  }
+}

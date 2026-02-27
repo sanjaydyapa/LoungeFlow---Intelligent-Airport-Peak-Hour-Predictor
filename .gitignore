@@ -1,0 +1,34 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules/
+dist/
+.env
+__pycache__/
+*.pyc
+*.pkl
+backend/artifacts_optimized/
+backend/artifacts_test/
+backend/_compare.py
+backend/analyze_accuracy.py
+backend/check_sim.py
+backend/new_model_test.py
+backend/train_model_old.py
+backend/train_model_optimized.py
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
